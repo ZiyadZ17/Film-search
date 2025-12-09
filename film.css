@@ -1,0 +1,52 @@
+* {
+    box-sizing: border-box;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+.back {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin: 20px 0;
+    text-decoration: none;
+    color: #fff;
+    background-color: #000000;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 10px;
+    width: 120px;
+    height: 60px;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.back:hover {
+    background-color: #222;
+}
+
+.back:active {
+    background-color: #444;
+}
+
+.film {
+    width: 100%;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+.film-img {
+    width: 60%;
+    height: 80%;
+    margin: auto;
+    object-fit: cover;
+    border-radius: 5px;
+    border: 1px solid black;
+}
+
+.film-plot {
+    margin-top: 50px;
+}
